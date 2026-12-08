@@ -1,5 +1,7 @@
 # Business Nexus - Entrepreneurs & Investors Platform
 
+![Language](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) [![Live Demo](https://img.shields.io/badge/Live_Demo-visit-2EA44F?logo=vercel&logoColor=white)](https://nexus-project-by-shoaib.vercel.app) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/Nexus-project?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/Nexus-project/main?label=last%20commit)
+
 > A front-end platform that connects entrepreneurs with investors: role-based dashboards, deals, document chamber, chat, calendar, video calls and payments.
 
 ## Overview
@@ -37,3 +39,9 @@ Then open the printed localhost URL in your browser.
 ## Author
 
 **Shoaib Arshad** - [GitHub](https://github.com/shoaibarshad80) - [Portfolio](https://shoaibarshad-seven.vercel.app)
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
